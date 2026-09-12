@@ -1,0 +1,19 @@
+# delayed-order-followup-go
+
+> Schedule a fulfilled order follow-up, then publish its customer update from one Go service.
+
+## What this repository proves
+
+User outcome: A single-binary reference for deciding, scheduling, and dispatching customer order updates.
+Use case: delayed-order-followup
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: go
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `client.CronCreate`
+
+Infrai capabilities used: cron.create, queue.publish
+Runnable entry points: `main.go`
+Verification sources: `checkout_followup_test.go`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
